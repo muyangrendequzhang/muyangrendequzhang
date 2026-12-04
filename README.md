@@ -144,7 +144,6 @@
 <td width="50%" valign="top">
 
 
-<<<<<<< HEAD
 </td>
 </tr>
 </table>
