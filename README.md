@@ -117,7 +117,7 @@
 
 ## 🌱 开源贡献
 
-我在 [ydflow/Trail](https://github.com/ydflow/Trail)（本地优先的 AI 投资研究工作台）等上游仓库提交过 PR，主要碰的是 **时间语义、数据正确性、内容数据** 这几类容易被忽略但很要命的问题。
+我主要在两个上游仓库做贡献：[AgentScope](https://github.com/agentscope-ai/agentscope)（开源 Agent 框架）和 [ydflow/Trail](https://github.com/ydflow/Trail)（本地优先的 AI 投资研究工作台）。碰的多是 **可用性、时间语义、数据正确性** 这类容易被忽略、却直接影响能不能用的地方。
 
 <table>
 <tr>
@@ -125,7 +125,7 @@
 
 **⏱️ 时间与数据正确性**
 
-修复除权除息日期只用日期渲染时被时区偏移的问题，统一按 UTC 处理；修复 K 线排序错乱。
+修正日期渲染与行情排序中语义不一致的问题。
 
 [Trail #112](https://github.com/ydflow/Trail/pull/112) · [Trail #210](https://github.com/ydflow/Trail/pull/210)
 
@@ -134,9 +134,20 @@
 
 **📈 行情窗口语义**
 
-按观点生成时间划定行情窗口，避免入场价与最大回撤把观点发布之前的历史也算进去。
+重新划定行情区间的边界，让统计口径只覆盖真正相关的区间。
 
 [Trail #218](https://github.com/ydflow/Trail/pull/218) ![Open](https://img.shields.io/badge/-OPEN-168b83?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🐍 可选依赖的报错体验 · AgentScope**
+
+通读可选依赖的装配路径时发现：同为可选后端，报错信息却存在体验断层。提 Issue 后推动了修复，**PR 已合并**；随后又把同样的处理补齐到剩余几处，**目前仍在评审中**。
+
+[Issue #4475](https://github.com/agentscope-ai/agentscope/issues/4475) · [PR #4600](https://github.com/agentscope-ai/agentscope/pull/4600) ![Merged](https://img.shields.io/badge/-MERGED-2ea44f?style=flat-square) · [PR #4670](https://github.com/agentscope-ai/agentscope/pull/4670) ![Open](https://img.shields.io/badge/-OPEN-168b83?style=flat-square)
 
 </td>
 </tr>
@@ -144,14 +155,17 @@
 </table>
 
 <details>
-<summary><b>展开看我的 PR 一览</b>（含状态说明）</summary>
+<summary><b>展开看我的 PR 一览</b></summary>
 
-| 仓库 | PR | 状态 | 内容 |
+| 仓库 | PR | 状态 | 方向 |
 | --- | --- | --- | --- |
-| ydflow/Trail | [#112](https://github.com/ydflow/Trail/pull/112) | ✅ 已合并 | date-only 除权除息日期按 UTC 渲染 |
-| ydflow/Trail | [#210](https://github.com/ydflow/Trail/pull/210) | ✅ 已合并 | 修复 K 线排序问题 |
+| agentscope-ai/agentscope | [#4600](https://github.com/agentscope-ai/agentscope/pull/4600) | ✅ 已合并 | 可选依赖的报错体验 |
+| ydflow/Trail | [#112](https://github.com/ydflow/Trail/pull/112) | ✅ 已合并 | 日期渲染 |
+| ydflow/Trail | [#210](https://github.com/ydflow/Trail/pull/210) | ✅ 已合并 | 行情排序 |
+| agentscope-ai/agentscope | [#4670](https://github.com/agentscope-ai/agentscope/pull/4670) | 🟢 开放中 | 同上，补齐剩余后端 |
+| ydflow/Trail | [#218](https://github.com/ydflow/Trail/pull/218) | 🟢 开放中 | 行情窗口语义 |
 
-<sub>状态以 GitHub 实际为准，可点上方搜索链接实时查看。</sub>
+<sub>细节都在链接里。</sub>
 
 </details>
 
