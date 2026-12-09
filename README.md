@@ -1,5 +1,7 @@
 
-![alt text](R-C.jpg)
+<p align="center">
+  <img src="./profile-banner.gif" width="100%" alt="Building AI agents that actually do the work." />
+</p>
 
 <div align="center">
 
