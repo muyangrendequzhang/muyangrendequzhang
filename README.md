@@ -117,7 +117,7 @@
 
 ## 🌱 开源贡献
 
-我在 [ydflow/Trail](https://github.com/ydflow/Trail)（本地优先的 AI 投资研究工作台）等上游仓库提交过 PR，主要碰的是 **时间语义、数据正确性、内容数据** 这几类容易被忽略但很要命的问题。
+我主要在两个上游仓库做贡献：[AgentScope](https://github.com/agentscope-ai/agentscope)（开源 Agent 框架）和 [ydflow/Trail](https://github.com/ydflow/Trail)（本地优先的 AI 投资研究工作台）。碰的多是 **报错体验、时间语义、数据正确性** 这类容易被忽略、但直接影响可用性的问题。
 
 <table>
 <tr>
@@ -140,6 +140,20 @@
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🐍 可选依赖的报错一致性 · AgentScope**
+
+通读 AgentScope 的可选依赖装配路径，发现 **9 个可选后端在缺少 SDK 时直接抛裸的 `ModuleNotFoundError`**，而另外 6 个已经会提示该装哪个 extra——同一件事两种体验。提 Issue 后维护者认可了这个不一致，我随之落地实现：
+
+- **已合并**：4 个向量库（Qdrant / MongoDB / Elasticsearch / Milvus Lite）改为在首次取 client 时才导入 SDK，缺失时抛出带 `pip install "agentscope[vdb-xxx]"` 命令的 `ImportError`，并保留原始异常作为 cause；实例化不再因为没装 SDK 就失败。实测跑通相关测试 **97 项 + 57 子用例**。
+- **开放中**：把同样的守卫补齐到剩余 5 个后端（SQL storage / E2B / Docker / K8s / Ollama）。
+
+[Issue #4475](https://github.com/agentscope-ai/agentscope/issues/4475) · [PR #4600](https://github.com/agentscope-ai/agentscope/pull/4600) ![Merged](https://img.shields.io/badge/-MERGED-2ea44f?style=flat-square) · [PR #4670](https://github.com/agentscope-ai/agentscope/pull/4670) ![Open](https://img.shields.io/badge/-OPEN-168b83?style=flat-square)
+
+</td>
+</tr>
 
 </table>
 
@@ -148,8 +162,11 @@
 
 | 仓库 | PR | 状态 | 内容 |
 | --- | --- | --- | --- |
+| agentscope-ai/agentscope | [#4600](https://github.com/agentscope-ai/agentscope/pull/4600) | ✅ 已合并 | 4 个向量库缺 SDK 时给出安装提示 |
 | ydflow/Trail | [#112](https://github.com/ydflow/Trail/pull/112) | ✅ 已合并 | date-only 除权除息日期按 UTC 渲染 |
 | ydflow/Trail | [#210](https://github.com/ydflow/Trail/pull/210) | ✅ 已合并 | 修复 K 线排序问题 |
+| agentscope-ai/agentscope | [#4670](https://github.com/agentscope-ai/agentscope/pull/4670) | 🟢 开放中 | 剩余 5 个后端补齐同名守卫 |
+| ydflow/Trail | [#218](https://github.com/ydflow/Trail/pull/218) | 🟢 开放中 | 按观点生成时间划定行情窗口 |
 
 <sub>状态以 GitHub 实际为准，可点上方搜索链接实时查看。</sub>
 
