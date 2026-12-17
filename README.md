@@ -138,7 +138,7 @@
 
 重新划定行情区间的边界，让统计口径只覆盖真正相关的区间。
 
-[Trail #218](https://github.com/ydflow/Trail/pull/218) ![Open](https://img.shields.io/badge/-OPEN-168b83?style=flat-square)
+[Trail #218](https://github.com/ydflow/Trail/pull/218)
 
 </td>
 </tr>
@@ -147,9 +147,9 @@
 
 **🐍 可选依赖的报错体验 · AgentScope**
 
-通读可选依赖的装配路径时发现：同为可选后端，报错信息却存在体验断层。提 Issue 后推动了修复，**PR 已合并**；随后又把同样的处理补齐到剩余几处，**目前仍在评审中**。
+通读可选依赖的装配路径时发现：同为可选后端，报错信息却存在体验断层。自己提 Issue、自己落地修复，两次提交**均已合并**。
 
-[Issue #4475](https://github.com/agentscope-ai/agentscope/issues/4475) · [PR #4600](https://github.com/agentscope-ai/agentscope/pull/4600) ![Merged](https://img.shields.io/badge/-MERGED-2ea44f?style=flat-square) · [PR #4670](https://github.com/agentscope-ai/agentscope/pull/4670) ![Open](https://img.shields.io/badge/-OPEN-168b83?style=flat-square)
+[Issue #4475](https://github.com/agentscope-ai/agentscope/issues/4475) · [PR #4600](https://github.com/agentscope-ai/agentscope/pull/4600) ![Merged](https://img.shields.io/badge/-MERGED-2ea44f?style=flat-square) · [PR #4670](https://github.com/agentscope-ai/agentscope/pull/4670) ![Merged](https://img.shields.io/badge/-MERGED-2ea44f?style=flat-square)
 
 </td>
 </tr>
@@ -162,10 +162,10 @@
 | 仓库 | PR | 状态 | 方向 |
 | --- | --- | --- | --- |
 | agentscope-ai/agentscope | [#4600](https://github.com/agentscope-ai/agentscope/pull/4600) | ✅ 已合并 | 可选依赖的报错体验 |
+| agentscope-ai/agentscope | [#4670](https://github.com/agentscope-ai/agentscope/pull/4670) | ✅ 已合并 | 同上，补齐剩余后端 |
 | ydflow/Trail | [#112](https://github.com/ydflow/Trail/pull/112) | ✅ 已合并 | 日期渲染 |
 | ydflow/Trail | [#210](https://github.com/ydflow/Trail/pull/210) | ✅ 已合并 | 行情排序 |
-| agentscope-ai/agentscope | [#4670](https://github.com/agentscope-ai/agentscope/pull/4670) | 🟢 开放中 | 同上，补齐剩余后端 |
-| ydflow/Trail | [#218](https://github.com/ydflow/Trail/pull/218) | 🟢 开放中 | 行情窗口语义 |
+| ydflow/Trail | [#218](https://github.com/ydflow/Trail/pull/218) | ✅ 已合并 | 行情窗口语义 |
 
 <sub>细节都在链接里。</sub>
 
@@ -233,7 +233,6 @@
 
 [![GitHub 主页](https://img.shields.io/badge/GitHub-muyangrendequzhang-25364a?style=flat-square&logo=github&logoColor=white)](https://github.com/muyangrendequzhang)
 [![合并的 PR](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2Bauthor%253Amuyangrendequzhang%2Bis%253Amerged%2B-user%253Amuyangrendequzhang%26per_page%3D1&query=%24.total_count&label=%E5%B7%B2%E5%90%88%E5%B9%B6%20PR&color=2ea44f&style=flat-square)](https://github.com/search?q=is%3Apr+author%3Amuyangrendequzhang+is%3Amerged+-user%3Amuyangrendequzhang&type=pullrequests)
-[![开放的 PR](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2Bauthor%253Amuyangrendequzhang%2Bis%253Aopen%2B-user%253Amuyangrendequzhang%26per_page%3D1&query=%24.total_count&label=%E5%BC%80%E6%94%BE%E4%B8%AD%20PR&color=168b83&style=flat-square)](https://github.com/search?q=is%3Apr+author%3Amuyangrendequzhang+is%3Aopen+-user%3Amuyangrendequzhang&type=pullrequests)
 
 </div>
 
@@ -273,8 +272,13 @@
   保留下面的动态徽章即可（徽章走 img.shields.io，实测可用）。
 
 【4】动态徽章会自动更新
-  「已合并 PR」「开放中 PR」用 shields.io 的 dynamic/json 实时查询 GitHub API，
+  「已合并 PR」用 shields.io 的 dynamic/json 实时查询 GitHub API，
   数字会随你的 PR 状态自动变化，不需要手动改。
+  （原来还有一枚「开放中 PR」，因当前开放数为 0 会显示 0，已移除；
+    以后攒到几条开放中的 PR 想加回来，直接复制下面这行：）
+
+  [![开放的 PR](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2Bauthor%253Amuyangrendequzhang%2Bis%253Aopen%2B-user%253Amuyangrendequzhang%26per_page%3D1&query=%24.total_count&label=%E5%BC%80%E6%94%BE%E4%B8%AD%20PR&color=168b83&style=flat-square)](https://github.com/search?q=is%3Apr+author%3Amuyangrendequzhang+is%3Aopen+-user%3Amuyangrendequzhang&type=pullrequests)
+
   注意：GitHub API 未认证请求限制 60 次/小时/IP，
   如果有人频繁刷新导致徽章显示 "invalid"，过一会儿会自动恢复。
 
