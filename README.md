@@ -119,7 +119,7 @@
 
 ## 🌱 开源贡献
 
-我主要在两个上游仓库做贡献：[AgentScope](https://github.com/agentscope-ai/agentscope)（开源 Agent 框架）和 [ydflow/Trail](https://github.com/ydflow/Trail)（本地优先的 AI 投资研究工作台）。碰的多是 **可用性、时间语义、数据正确性** 这类容易被忽略、却直接影响能不能用的地方。
+我主要在两个上游仓库做贡献：[AgentScope](https://github.com/agentscope-ai/agentscope) <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fagentscope-ai%2Fagentscope&query=%24.stargazers_count&label=stars&color=e3b341&style=flat-square&logo=github&logoColor=white" alt="AgentScope stars" /> 和 [ydflow/Trail](https://github.com/ydflow/Trail) <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fydflow%2FTrail&query=%24.stargazers_count&label=stars&color=e3b341&style=flat-square&logo=github&logoColor=white" alt="Trail stars" />。碰的多是 **可用性、时间语义、数据正确性** 这类容易被忽略、却直接影响能不能用的地方。
 
 <table>
 <tr>
